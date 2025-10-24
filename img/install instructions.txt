@@ -1,0 +1,12 @@
+Made by AverageGT... ah who cares.
+Thanks for downloading my mod!
+
+Drag and drop gameconfig.xml in this location:
+mods > update > update.rpf > common > data
+
+Using the mods folder is optional but really recommended!
+Do it through OpenIV or else you won't be able to access update.rpf!
+
+Also install the heap limit adjuster by FiveM Systems Division: https://www.gta5-mods.com/tools/heap-limit-adjuster-600-mb-of-heap
+
+Thanks, happy modding!

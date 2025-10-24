@@ -1,0 +1,1223 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: #202425;
+
+  font-family: "firstfont";
+}
+header {
+  display: flex;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #1d1f20;
+  border-bottom: 1px solid #3f4044;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding-left: 10px;
+  font-size: 0.9rem;
+  height: 66px;
+  box-sizing: border-box;
+  z-index: 10000;
+  color: #ded8cf;
+}
+.zoomg-logo img {
+  max-width: 120px;
+  height: auto;
+  /* margin-right: 8px; */
+  margin-top: 6px;
+}
+
+.list .header-main-ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-right: 200px;
+}
+.list .header-main-ul li {
+  display: flex;
+  color: #e8e2d8;
+  margin: 8px 2px;
+  text-decoration: none;
+  list-style: none;
+  padding: 8px;
+  align-items: center;
+  cursor: pointer;
+  white-space: nowrap;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.list .header-main-ul .border-left {
+  border-left: 1px solid #3f4044;
+  height: 4px;
+  padding-left: 20px;
+}
+.list .going-to-hide {
+  display: inline-block;
+}
+
+.list ul li:hover {
+  color: #ee2d58;
+}
+.list .header-main-ul li img {
+  width: 20px;
+  height: 20px;
+  margin-left: 6px;
+}
+.navbars {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex: 1;
+}
+
+.header-secondry-ul {
+  background-color: #292c2d;
+  position: absolute;
+  top: 36px;
+  right: 10px;
+  width: 150px;
+  border-radius: 10px;
+  padding-top: 2px;
+  padding-right: 12px;
+  font-size: 0.8rem;
+  display: none;
+ 
+}
+.relative-li:hover .header-secondry-ul {
+  display: block;
+}
+.going-to-hide {
+  display: block;
+}
+.relative-li {
+  position: relative;
+}
+.panel {
+  display: flex;
+  justify-content: center;
+  position: relative;
+  margin-left: 10px;
+  cursor: pointer;
+}
+.panel path {
+  color: #ded8cf;
+}
+.panel .down {
+  margin-top: 5px;
+  margin-left: 15px;
+}
+.hamburger-icon {
+  display: none;
+  color: #e8e2d8;
+  top: 27px;
+  right: 25px;
+}
+
+.fc26-back {
+  background-color: #000;
+  position: relative;
+  display: grid;
+  grid-template-rows: auto auto;
+  gap: 0;
+}
+
+.fc26-container {
+  display: flex;
+  margin: auto;
+  width: 100%;
+  max-width: 1250px;
+  background-color: #000;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+  padding: 0 15px;
+  box-sizing: border-box;
+  min-height: 500px;
+}
+
+.fc26-container .fc26-img {
+  position: relative;
+}
+
+.fc26-container .fc26-img img {
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  display: block;
+}
+
+.fc26-container .fc26-img .img-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 1) 0%,
+    rgba(0, 0, 0, 0) 50%,
+    rgba(0, 0, 0, 0) 50%,
+    rgba(0, 0, 0, 1) 100%
+  );
+}
+.fc26-container .fc26-txt {
+  color: #fffdf8;
+  display: flex;
+  flex-direction: column;
+}
+.fc26-container .fc26-txt h4 {
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+.fc26-container .fc26-txt p {
+  margin-top: 28px;
+  font-size: 1rem;
+  position: relative;
+}
+.fc26-container .fc26-txt p img {
+  width: 15px;
+  height: 15px;
+  position: absolute;
+  right: 120px;
+  top: 5px;
+}
+
+.fc26-container::after {
+  content: "";
+  position: absolute;
+  bottom: -32px;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  background: linear-gradient(
+    to bottom,
+    rgba(60, 64, 67, 0.8) 0%,
+    rgba(60, 64, 67, 0.5) 50%,
+    rgba(60, 64, 67, 0.051) 100%
+  );
+  backdrop-filter: blur(8px);
+  z-index: 2;
+  border-radius: 20px 20px 0 0;
+}
+
+.topic-news {
+  height: 300px;
+  position: relative;
+  bottom: auto;
+  left: auto;
+  transform: none;
+  margin: -30px auto 0;
+  max-width: 70%;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  z-index: 10;
+  flex-wrap: nowrap;
+  overflow-x: hidden;
+  gap: 15px;
+  padding: 0 15px;
+  box-sizing: border-box;
+}
+.topic-news-section {
+  width: 280px;
+  height: 250px;
+  margin: 0 10px;
+  display: flex;
+  flex-shrink: 1;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 20px;
+  flex-shrink: 0;
+  transition: 0.3s;
+}
+.topic-news-section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0px 40px rgba(0, 0, 0, 0.8);
+}
+.topic-news-section img {
+  max-height: 100%;
+  max-width: 100%;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.topic-news .topic-news-section p {
+  font-size: 0.9rem;
+  font-weight: bold;
+  font-family: "firstfont";
+  color: #e8e2d8;
+  margin-top: 10px;
+}
+.topic-news-calender {
+  color: #ded8cf;
+  font-size: 0.7rem;
+  display: flex;
+  align-items: center;
+}
+.topic-news-calender img {
+  margin: 0 8px;
+}
+
+.topic-news-calender img {
+  color: #e8e2d8;
+  width: 20px;
+  height: 20px;
+}
+
+.montakhab-sardabir {
+  display: flex;
+  margin: 30px 17.5% 50px;
+
+  color: #ded8cf;
+  font-size: 0.9rem;
+}
+.montakhab-sardabir img {
+  width: 5px;
+  height: 20px;
+  margin-left: 10px;
+  margin-top: 2px;
+}
+
+.under-topic {
+  position: relative;
+  bottom: auto;
+  left: auto;
+  transform: none;
+  margin: 20px auto 0;
+  max-width: 70%;
+  /* margin: 0 auto; */
+  /* max-width: 1300px; */
+  /* height: auto; */
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  /* margin-top: -60px; */
+  z-index: 10;
+  flex-wrap: nowrap;
+  overflow-x: hidden;
+  gap: 15px;
+  padding: 0 15px;
+  box-sizing: border-box;
+}
+.under-topic .under-topic-section {
+  width: 280px;
+  height: 250px;
+  margin: 0 10px;
+  display: flex;
+  flex-shrink: 1;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 20px;
+  flex-shrink: 0;
+}
+.under-topic .under-topic-section img {
+  max-height: 100%;
+  max-width: 100%;
+  border-radius: 20px;
+  object-fit: cover;
+}
+.under-topic .under-topic-section p {
+  font-size: 0.9rem;
+  font-weight: bold;
+  font-family: "firstfont";
+  color: #e8e2d8;
+  margin-top: 10px;
+}
+.under-topic .under-topic-section .topic-news-calender {
+  color: #ded8cf;
+  font-size: 0.8rem;
+  display: flex;
+}
+.under-topic .under-topic-section .topic-news-calender img {
+  margin: 0 8px;
+}
+
+.under-topic .under-topic-section .topic-news-calender img {
+  color: #e8e2d8;
+  width: 20px;
+  height: 20px;
+}
+
+.az-dast-nadahid {
+  display: flex;
+  padding-right: 30%;
+  margin-top: 40px;
+  color: #ded8cf;
+  font-size: 0.9rem;
+}
+.az-dast-nadahid img {
+  width: 5px;
+  height: 20px;
+  margin-left: 10px;
+  margin-bottom: 10px;
+  margin-top: 2px;
+}
+
+.main-content {
+  display: flex;
+  max-width: 100%;
+  gap: 40px;
+}
+.right-side-contents {
+  /* max-width: 50%; */
+  flex: 1;
+  height: 1000px;
+  /* padding-right: 15%; */
+}
+.big-content {
+  height: 300px;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("../img/under-topic/sega-games-wallpaper-68ab6c34df4c2a435ff5949e.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: right center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  color: #ded8cf;
+  border-radius: 20px;
+
+  margin-right: 30%;
+}
+.big-content h2 {
+  margin-top: 20%;
+  text-align: center;
+  font-size: 1.3rem;
+}
+.big-content-time {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.7rem;
+  width: 80%;
+  margin: 0 70px 20px;
+  padding: 0 20px;
+}
+
+.four-items-content {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, auto);
+  gap: 15px;
+  margin-top: 20px;
+  padding-right: 30%;
+}
+
+.small-content {
+  min-height: 145px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+}
+.small-content h2 {
+  font-size: 0.9rem;
+  font-weight: bolder;
+  margin-top: 18%;
+  text-align: center;
+}
+
+.small-content .small-content-time {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.7rem;
+  width: 80%;
+  /* margin: 0 70px 20px; */
+  /* padding: 0 20px; */
+}
+
+#st-item {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("../img/under-topic/player-esports-video-games-6893d59c121d0ae8cadbd165.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: right center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  color: #ded8cf;
+  border-radius: 20px;
+}
+#nd-item {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("../img/under-topic/7-similar-anime-takopis-original-sin-68a64e0143601c20591a910f.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: right center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  color: #ded8cf;
+  border-radius: 20px;
+}
+#rd-item {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("../img/under-topic/10-anime-irib-6899a043121d0ae8cadbe16f.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: right center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  color: #ded8cf;
+  border-radius: 20px;
+}
+#th-item {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("../img/under-topic/2023-8-red-dead-redemption-characters-poster-66cc7d102b5676090d02c10b.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: right center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  color: #ded8cf;
+  border-radius: 20px;
+}
+
+.jadid-tarin-baziha {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 60px;
+  padding-right: 30%;
+}
+
+.jadid-tarin-baziha .red-line {
+  width: 5px;
+  height: 20px;
+  margin-left: 10px;
+  margin-bottom: 10px;
+  margin-top: 2px;
+}
+
+.see-all {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+.see-all p {
+  font-size: 0.7rem;
+  font-weight: bolder;
+  color: #ded8cf;
+}
+
+.see-all .arrow {
+  width: 14px;
+  height: auto;
+  transform: translateY(1px);
+}
+.new-games {
+  display: flex;
+}
+.new-games p {
+  font-size: 1rem;
+  font-weight: bolder;
+  color: #ded8cf;
+}
+
+.first-2item {
+  display: flex;
+  padding-right: 27%;
+}
+.first-2item img {
+  width: 30px;
+  height: 30px;
+  margin-top: 60px;
+}
+#silent-hill {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("../img/under-topic/silent-hill-f-site-68dd4aae480c57c7d248f9e1.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: right center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  color: #ded8cf;
+  border-radius: 20px;
+}
+#dark-souls {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("../img/under-topic/wall-2-68ca6111a12e66f5cfb560fe.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: right center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  color: #ded8cf;
+  border-radius: 20px;
+}
+#silent-hill h2 {
+  font-size: 0.8rem;
+  margin-top: 20%;
+}
+#dark-souls h2 {
+  font-size: 0.8rem;
+  margin-top: 20%;
+}
+.border-for-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  border-left: 1px solid #3f4044;
+  border-right: 1px solid #3f4044;
+}
+#Caught-Stealing {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("../img/under-topic/caught-stealing-review-film-hank-68e0e5e8480c57c7d24903c4.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: right center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  color: #ded8cf;
+  border-radius: 20px;
+}
+#House-of-Guinness {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("../img/under-topic/house-of-guinness-review-68debcbb480c57c7d248fe5b.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: right center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  color: #ded8cf;
+  border-radius: 20px;
+}
+.left-side-contents {
+  width: 50%;
+  height: 1210px;
+  background-color: #1d1f20;
+  margin-top: 45px;
+}
+.video-kotah {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 70%;
+  box-sizing: border-box;
+  margin-top: 40px;
+  padding-right: 4%;
+}
+.video-kotah .new-games p {
+  font-size: 0.9rem;
+}
+.video-kotah .red-line {
+  width: 5px;
+  height: 20px;
+  margin-left: 10px;
+  margin-bottom: 10px;
+  margin-top: 2px;
+}
+.ghorsi-lists {
+  display: flex;
+  gap: 15px;
+  padding-right: 4%;
+  margin-top: 30px;
+  color: #ded8cf;
+  font-size: 0.8rem;
+  font-family: "secondfont";
+}
+.ghorsi-list-items {
+  border: 0.4px solid #3f4044;
+  border-radius: 1rem;
+  padding: 4px 16px;
+}
+#active-ghors {
+  background-color: #3f4044;
+}
+#active-ghors:hover {
+  background-color: #5b5d62;
+  color: #ded8cf;
+}
+.ghorsi-list-items:hover {
+  color: #8a8c92;
+}
+.for-icon {
+  display: flex;
+  margin-top: 25px;
+  height: 150px;
+}
+.for-icon .just-icon {
+  width: 30px;
+  height: 30px;
+  margin-top: 55px;
+}
+.insta-style {
+  width: 400px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  width: 70%;
+  border-left: 1px solid #3f4044;
+  border-right: 1px solid #3f4044;
+}
+.insta-style .insta-stories {
+  border-radius: 50%;
+  border: 3px solid #a5182d;
+  /* overflow: hidden; */
+}
+.insta-style div {
+  width: 75px;
+  height: 75px;
+}
+.insta-style .insta-stories img {
+  border-radius: 50%;
+  width: 100%;
+  max-height: 100%;
+  display: block;
+}
+.insta-style p {
+  color: #ded8cf;
+  font-size: 0.8rem;
+  text-align: center;
+  justify-content: center;
+  line-height: 20px;
+  font-weight: bolder;
+  margin-top: 10px;
+}
+
+.last-contents {
+  display: flex;
+  /* justify-content: space-between; */
+  align-items: center;
+  width: 70%;
+  box-sizing: border-box;
+  margin-top: 40px;
+  padding-right: 4%;
+}
+.last-contents p {
+  font-size: 1.8rem;
+  color: #ded8cf;
+}
+.last-contents .red-line {
+  width: 5px;
+  height: 20px;
+  margin-left: 10px;
+  margin-bottom: 10px;
+  margin-top: 2px;
+}
+
+.ghorsi-lists2 ul {
+  display: flex;
+  gap: 15px;
+  padding-right: 4%;
+  margin-top: 30px;
+  color: #ded8cf;
+  font-size: 0.8rem;
+  font-family: "secondfont";
+  list-style: none;
+}
+.ghorsi-lists2 ul li {
+  gap: 5px;
+  border: 0.4px solid #3f4044;
+  border-radius: 1rem;
+  padding: 4px 16px;
+  display: block;
+}
+.ghorsi-lists2 ul li p {
+  color: #ded8cf;
+}
+.ghorsi-lists2 li:hover {
+  color: #8a8c92;
+}
+.spam-contents {
+  margin-left: 30%;
+  margin-right: 4%;
+}
+.spam-contents figure {
+  margin-top: 40px;
+  border-bottom: 0.4px solid #3f4044;
+  padding: 1% 0;
+  display: flex;
+  justify-content: space-between;
+}
+.spam-contents figure img {
+  max-width: 220px;
+  max-height: 160px;
+  border-radius: 0.6rem;
+}
+.spam-contents figure figcaption {
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #ded8cf;
+  font-size: 1rem;
+  font-family: "secondfont";
+  transition: 0.3s;
+}
+.spam-contents .see-all {
+  margin-top: 15px;
+  font-size: 0.8rem;
+}
+
+.spam-contents figure figcaption:hover {
+  color: #ee2d58;
+}
+
+.pishnehad-zoomg {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 70%;
+  box-sizing: border-box;
+  padding-top: 60px;
+  margin: 0 14.5%;
+}
+.pishnehad-zoomg .new-games p {
+  font-size: 1rem;
+}
+.pishnehad-zoomg .red-line {
+  width: 5px;
+  height: 20px;
+  margin-left: 10px;
+  margin-bottom: 10px;
+  margin-top: 2px;
+}
+.end-conts {
+  overflow-x: hidden;
+}
+.ended {
+  overflow-x: hidden;
+}
+#hm-ghorsi {
+  padding: 0 11.5%;
+  padding-top: 12px;
+}
+.end-items {
+  display: flex;
+  /* justify-content: center; */
+  margin-top: 40px;
+  padding: 0 250px;
+  width: 100%;
+}
+.end-items .arrow-img {
+  width: 30px;
+  height: 30px;
+  margin-top: 110px;
+}
+.end-items article {
+  margin: 0;
+}
+#larger-pls {
+  border-left: 1px solid #3f4044;
+  border-right: 1px solid #3f4044;
+  padding: 0;
+  gap: 40px;
+}
+.ended .end-items {
+  margin-top: 10px;
+}
+#larger-pls2 {
+  border: none;
+  padding-right: 3%;
+  /* padding-top: 10px; */
+  gap: 25px;
+  height: 380px;
+}
+#darker-pls {
+  background-color: #1d1f20;
+  position: relative;
+  height: 320px;
+  margin-top: 10px;
+}
+#darker-pls::before {
+  content: "";
+  position: absolute;
+  top: 0px;
+  left: 7px;
+  width: 100%;
+  height: 100%;
+  background: #212121;
+  border-radius: 12px;
+  transform: rotate(-1deg) translate(-8px, 8px);
+  z-index: -1;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.728);
+}
+#darker-pls::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -7px;
+  width: 100%;
+  height: 100%;
+  background: #272727;
+  border-radius: 12px;
+  transform: rotate(1deg) translate(8px, 8px);
+  z-index: -2;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+#darker-pls img {
+  border-bottom-left-radius: 0px;
+  border-bottom-right-radius: 0px;
+}
+.peynevesht {
+  padding: 10px 18px;
+  position: absolute;
+  top: 160px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 0 auto;
+}
+.peynevesht #bigger {
+  transition: 0.2s;
+}
+.peynevesht #bigger:hover {
+  color: #ee2d58;
+}
+.peynevesht #neveshte {
+  font-size: 0.8rem;
+  color: #747a7d;
+}
+footer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  border-top: 1px solid #3f4044;
+  background-color: #1d1f20;
+  color: #ded8cf;
+  overflow: hidden;
+}
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 300px;
+  border-bottom: 1px solid #3f4044;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  padding: 130px 20px 20px;
+  position: relative;
+  background-color: #1d1f20;
+  overflow: hidden;
+  margin-bottom: 60px;
+}
+.footer-content::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 1px;
+  background: linear-gradient(
+    to bottom,
+    #1d1f20 0%,
+    #1d1f20 30%,
+    #2a2c2d 60%,
+    #3f4044 100%
+  );
+}
+
+.footer-content::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 1px;
+  background: linear-gradient(
+    to bottom,
+    #1d1f20 0%,
+    #1d1f20 30%,
+    #2a2c2d 60%,
+    #3f4044 100%
+  );
+}
+
+.footer-content .red-line {
+  position: absolute;
+  bottom: -2px;
+  left: 20%;
+  right: 20%;
+  height: 3px;
+  background: linear-gradient(to right, transparent, #ee2d58, transparent);
+  border-radius: 2px;
+  z-index: 2;
+}
+.footer-uls {
+  display: flex;
+
+  gap: 150px;
+  text-decoration: none;
+}
+.footer-uls ul {
+  list-style: none;
+}
+.footer-Ps span {
+  font-size: 0.85rem;
+}
+.footer-uls ul li {
+  margin: 23px 0;
+}
+
+.footer-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#logoo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  border: 1px solid #3f4044;
+  padding: 20px 45px;
+  margin: 0 8px;
+  border-radius: 8px;
+}
+
+@media (max-width: 1200px) {
+  .list .header-main-ul li.going-to-hide {
+    display: none;
+  }
+  .fc26-container .fc26-img img {
+    max-width: 600px;
+  }
+  .fc26-container .fc26-txt h4 {
+    font-size: 1.4rem;
+  }
+  .fc26-container .fc26-txt p {
+    font-size: 0.9rem;
+  }
+  .topic-news {
+    max-width: 1000px;
+  }
+  .under-topic {
+    max-width: 1000px;
+  }
+  .big-content h2 {
+    font-size: 1.1rem;
+    margin-top: 100px;
+  }
+  .small-content h2 {
+    font-size: 0.8rem;
+    margin-top: 50px;
+  }
+  #silent-hill h2 {
+    font-size: 0.8rem;
+    margin-top: 50px;
+  }
+  #dark-souls h2 {
+    font-size: 0.8rem;
+    margin-top: 50px;
+  }
+  .ghorsi-lists2 ul li p {
+    font-size: 0.6rem;
+    padding: 0;
+  }
+  .ghorsi-lists2 ul li {
+    padding: 2px 3px;
+  }
+  .end-conts {
+    margin-top: 70px;
+  }
+  .end-items {
+    padding-right: 0;
+  }
+  .pishnehad-zoomg {
+    margin: 0;
+    width: 100%;
+  }
+  .nemidoonam {
+    margin-right: 15%;
+  }
+  figcaption p {
+    font-size: 0.8rem;
+  }
+  figcaption {
+    padding-left: 40%;
+  }
+  .spam-contents figure {
+    margin-top: 10px;
+  }
+  .footer-content {
+    gap: 100px;
+    overflow: hidden;
+  }
+}
+
+@media (max-width: 992px) {
+  .list {
+    display: none;
+  }
+  .no-merge1 {
+    display: none;
+  }
+
+  header .zoomg-logo {
+    margin: 0;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+  }
+
+  .hamburger-icon {
+    display: block;
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  header .panel path {
+    display: none;
+  }
+  .fc26-back {
+    padding-bottom: 120px;
+    position: relative;
+  }
+
+  .fc26-container {
+    flex-direction: column;
+    text-align: center;
+    min-height: 350px;
+    padding: 0 20px;
+  }
+
+  .fc26-container .fc26-txt {
+    margin-bottom: 20px;
+    order: 2;
+    width: 100%;
+  }
+
+  .fc26-container .fc26-img {
+    order: 1;
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .fc26-container .fc26-img img {
+    max-width: 100%;
+    height: auto;
+  }
+  .img-overlay {
+    border-radius: 0;
+  }
+
+  .fc26-img::after {
+    width: 100%;
+    height: 60px;
+    bottom: -20px;
+  }
+  .topic-news {
+    overflow-x: auto;
+    margin-top: -140px;
+    padding: 0 20px;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .topic-news-section {
+    width: 270px;
+    height: 250px;
+  }
+  .under-topic {
+    overflow-x: auto;
+    margin-top: 40px;
+    padding: 0 20px;
+    width: 100%;
+    max-width: 100%;
+  }
+  .under-topic-section {
+    width: 270px;
+    height: 250px;
+  }
+  .insta-style {
+    overflow: hidden;
+  }
+  .montakhab-sardabir {
+    margin: 20px;
+  }
+  .main-content {
+    flex-direction: column;
+  }
+  .right-side-contents {
+    width: 100%;
+  }
+  .az-dast-nadahid {
+    padding: 20px;
+  }
+  .big-content {
+    margin: 20px;
+  }
+  .left-side-contents {
+    width: 100%;
+    justify-content: center;
+  }
+  .four-items-content {
+    padding: 20px;
+  }
+  .jadid-tarin-baziha {
+    padding: 0 20px;
+  }
+  .first-2item {
+    padding: 0 20px;
+  }
+  .for-icon {
+    margin: 20px auto;
+  }
+  .footer-content {
+    flex-direction: column;
+  }
+  footer {
+    margin-right: 5%;
+    overflow-x: hidden;
+  }
+}
+@media (max-width: 576px) {
+  .fc26-back {
+    padding-bottom: 100px;
+  }
+
+  .fc26-container {
+    min-height: 300px;
+    padding: 0 10px;
+  }
+
+  .fc26-container .fc26-txt h4 {
+    font-size: 1.1rem;
+    line-height: 1.4;
+  }
+
+  .fc26-container .fc26-txt p {
+    font-size: 0.8rem;
+    margin-top: 15px;
+  }
+
+  .fc26-img::after {
+    height: 60px;
+    bottom: -20px;
+  }
+  .ghorsi-lists2 {
+    overflow: hidden;
+  }
+}
